@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-invoice-hmac-permalink",
+  "version": "1.0.0",
+  "description": "Signs tamper-proof expiring URL query signatures for invoice/download links.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
